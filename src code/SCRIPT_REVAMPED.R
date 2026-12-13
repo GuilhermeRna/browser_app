@@ -4,7 +4,8 @@ library(readxl)
 library(data.table)
 #variants <- read_excel("variants.xlsx")
 #View(variants)
-variants <- read.table("variantes_rel", sep = "\t", header = T)
+
+variants <- read.table("variants.csv", sep = ";", header = T)
 Descriptions <- read.table("DDescriptions.tsv",sep = "\t")
 
 
@@ -46,15 +47,19 @@ View(cc)
 dd <- table(cc$strain,cc$Gene_name)
 da<-dd
 
-#dd <- dd[rowSums(dd) > 0,] # removing zeros dont use
 
 dd <- +( dd > 0)
-dd <- dd[order(rowSums(dd),decreasing = F),]
+da <- dd[order(rowSums(dd),decreasing = F),]
+db <- dd[,order(colSums(dd),decreasing = F)]
+dc <- dd[order(rowSums(dd),decreasing = F),order(colSums(dd),decreasing = F)]
 
+heatmap(da,Rowv = NA,col = c("lightgray", "steelblue"),scale = "none")
 
-heatmap(dd,Rowv = NA,col = c("lightgray", "steelblue"),scale = "none")
+heatmap(db,Colv = NA,col = c("lightgray", "steelblue"),scale = "none")
 
-heatmap(dd,col = c("lightgray", "steelblue"),scale = "none")
+heatmap(dc,Rowv=NA,Colv = NA,col = c("lightgray", "steelblue"),scale = "none")
+
+#heatmap(dd,col = c("lightgray", "steelblue"),scale = "none")
 
 
 
