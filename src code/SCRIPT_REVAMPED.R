@@ -45,22 +45,18 @@ cc <- cbind(cc , "descriptions" = as.character(Descriptions[matches,2]))
 View(cc)
 
 dd <- table(cc$strain,cc$Gene_name)
-da<-dd
-
-
 dd <- +( dd > 0)
+
 da <- dd[order(rowSums(dd),decreasing = F),]
 db <- dd[,order(colSums(dd),decreasing = F)]
 dc <- dd[order(rowSums(dd),decreasing = F),order(colSums(dd),decreasing = F)]
 
 heatmap(da,Rowv = NA,col = c("lightgray", "steelblue"),scale = "none")
-
 heatmap(db,Colv = NA,col = c("lightgray", "steelblue"),scale = "none")
-
 heatmap(dc,Rowv=NA,Colv = NA,col = c("lightgray", "steelblue"),scale = "none")
 
-#heatmap(dd,col = c("lightgray", "steelblue"),scale = "none")
-
+ee <- dc[,1:90]
+heatmap(ee,Rowv=NA,Colv = NA,col = c("lightgray", "steelblue"),scale = "none")
 
 
 
