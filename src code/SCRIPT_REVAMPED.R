@@ -35,29 +35,32 @@ debug2 <- function(){
   return(input)
 }
 input <- debug2()
-#comnetar ^
+#comentar^^
 
+#ativação dos filtros selecionados em debug2()
 cc <- xx[xx$GT %in% input$genot,]
 cc <- cc[cc$Impact %in% input$impacts,]
+###
+
 matches <- match(cc$Gene_name , Descriptions[,1] , nomatch = 27)
 cc <- cbind(cc , "descriptions" = as.character(Descriptions[matches,2]))
 
 View(cc)
 
 dd <- table(cc$strain,cc$Gene_name)
+
+#makes a tabela binaria e sem escala 
 dd <- +( dd > 0)
 
-da <- dd[order(rowSums(dd),decreasing = F),]
-db <- dd[,order(colSums(dd),decreasing = F)]
+#ordena os genes e as strains para aprecerem no heatmap
 dc <- dd[order(rowSums(dd),decreasing = F),order(colSums(dd),decreasing = F)]
 
-heatmap(da,Rowv = NA,col = c("lightgray", "steelblue"),scale = "none")
-heatmap(db,Colv = NA,col = c("lightgray", "steelblue"),scale = "none")
 heatmap(dc,Rowv=NA,Colv = NA,col = c("lightgray", "steelblue"),scale = "none")
 
+#teste
 ee <- dc[,1:90]
 heatmap(ee,Rowv=NA,Colv = NA,col = c("lightgray", "steelblue"),scale = "none")
-
+##
 
 
 
@@ -67,7 +70,6 @@ heatmap(ee,Rowv=NA,Colv = NA,col = c("lightgray", "steelblue"),scale = "none")
 # App     ####
 
 library(shiny)
-
 library(readxl)
 library(data.table)
 
