@@ -1,0 +1,313 @@
+Systematic_Name	Gene_Name	Feature_Type	Qualifier	Description
+C1_00240C_A	tT(AGU)6	tRNA	Uncharacterized	tRNA-Thr, predicted by tRNAscan-SE; AGU anticodon
+C1_00720W_A	tP(UGG)3	tRNA	Uncharacterized	tRNA-Pro, predicted by tRNAscan-SE; UGG anticodon
+C1_01020W_A	tA(AGC)4	tRNA	Uncharacterized	tRNA-Ala, predicted by tRNAscan-SE; AGC anticodon
+C1_01660C_A	tS(UGA)1	tRNA	Uncharacterized	tRNA-Ser, predicted by tRNAscan-SE; UGA anticodon
+C1_01730W_A	tA(AGC)3	tRNA	Uncharacterized	tRNA-Ala, predicted by tRNAscan-SE; AGC anticodon
+C1_02340C_A	tR(CCG)1	tRNA	Uncharacterized	tRNA-Arg, predicted by tRNAscan-SE; CCG anticodon
+C1_02540C_A	tR(UCU)4	tRNA	Uncharacterized	tRNA-Arg, predicted by tRNAscan-SE; UCU anticodon
+C1_03420W_A	tN(GUU)3	tRNA	Uncharacterized	tRNA-Asn, predicted by tRNAscan-SE; GUU anticodon
+C1_03570C_A	tL(UAA)3	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; UAA anticodon
+C1_03700C_A	tT(CGU)1	tRNA	Uncharacterized	tRNA-Thr, predicted by tRNAscan-SE; CGU anticodon
+C1_05310W_A	tP(UGG)1	tRNA	Uncharacterized	tRNA-Pro, predicted by tRNAscan-SE; UGG anticodon
+C1_05570W_A	tN(GUU)2	tRNA	Uncharacterized	tRNA-Asn, predicted by tRNAscan-SE; GUU anticodon
+C1_05580W_A	tN(GUU)1	tRNA	Uncharacterized	tRNA-Asn, predicted by tRNAscan-SE; GUU anticodon
+C1_05590W_A	tT(AGU)1	tRNA	Uncharacterized	tRNA-Thr, predicted by tRNAscan-SE; AGU anticodon
+C1_06950C_A	tP(AGG)1	tRNA	Uncharacterized	tRNA-Pro, predicted by tRNAscan-SE; AGG anticodon
+C1_06990C_A	tL(UAA)4	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; UAA anticodon
+C1_07310C_A	tL(AAG)2	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; AAG anticodon; has atypical G at position 32
+C1_09890C_A	tS(CGA)1	tRNA	Uncharacterized	tRNA-Ser, predicted by tRNAscan-SE; CGA anticodon
+C1_10900C_A	tI(UAU)1	tRNA	Uncharacterized	tRNA-Ile, predicted by tRNAscan-SE; UAU anticodon
+C1_11820W_A	tY(GUA)1	tRNA	Uncharacterized	tRNA-Tyr, predicted by tRNAscan-SE; GUA anticodon
+C1_11830W_A	tY(GUA)4	tRNA	Uncharacterized	tRNA-Tyr, predicted by tRNAscan-SE; GUA anticodon
+C1_12500C_A	tW(CCA)1	tRNA	Uncharacterized	tRNA-Trp, predicted by tRNAscan-SE; CCA anticodon
+C1_13890C_A	tA(AGC)7	tRNA	Uncharacterized	tRNA-Ala, predicted by tRNAscan-SE; AGC anticodon
+C2_00040C_A	tV(CAC)1	tRNA	Uncharacterized	tRNA-Val, predicted by tRNAscan-SE; CAC anticodon
+C2_01080C_A	tL(CAA)2	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; CAA anticodon
+C2_01290C_A	tL(UAA)1	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; UAA anticodon
+C2_01770C_A	tL(CAA)1	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; CAA anticodon
+C2_02480W_A	tV(AAC)1	tRNA	Uncharacterized	tRNA-Val, predicted by tRNAscan-SE; AAC anticodon
+C2_03660W_A	tE(CUC)1	tRNA	Uncharacterized	tRNA-Glu, predicted by tRNAscan-SE; CUC anticodon
+C2_03730W_A	tR(UCU)2	tRNA	Uncharacterized	tRNA-Arg, predicted by tRNAscan-SE; UCU anticodon
+C2_03740W_A	tF(GAA)2	tRNA	Uncharacterized	tRNA-Phe, predicted by tRNAscan-SE; GAA anticodon; has atypical tertiary T15A48 basepair (rather than R15Y48 basepair)
+C2_03850W_A	tR(UCU)3	tRNA	Uncharacterized	tRNA-Arg, predicted by tRNAscan-SE; UCU anticodon
+C2_03860W_A	tF(GAA)3	tRNA	Uncharacterized	tRNA-Phe, predicted by tRNAscan-SE; GAA anticodon; has atypical tertiary T15A48 basepair (rather than R15Y48 basepair)
+C2_04890C_A	tD(GUC)5	tRNA	Uncharacterized	tRNA-Asp, predicted by tRNAscan-SE; GUC anticodon
+C2_04920W_A	tG(GCC)3	tRNA	Uncharacterized	tRNA-Gly, predicted by tRNAscan-SE; GCC anticodon
+C2_05010W_A	tT(AGU)4	tRNA	Uncharacterized	tRNA-Thr, predicted by tRNAscan-SE; AGU anticodon
+C2_05240C_A	tQ(UUG)3	tRNA	Uncharacterized	tRNA-Gln, predicted by tRNAscan-SE; UUG anticodon
+C2_05430C_A	tI(AAU)3	tRNA	Uncharacterized	tRNA-Ile, predicted by tRNAscan-SE; AAU anticodon
+C2_05630C_A	tS(AGA)4	tRNA	Uncharacterized	tRNA-Ser, predicted by tRNAscan-SE; AGA anticodon
+C2_06050C_A	tM(CAU)3	tRNA	Uncharacterized	tRNA-Met, predicted by tRNAscan-SE; CAU anticodon
+C2_06500W_A	tI(AAU)1	tRNA	Uncharacterized	tRNA-Ile, predicted by tRNAscan-SE; AAU anticodon
+C2_07850C_A	tM(CAU)2	tRNA	Uncharacterized	tRNA-Met, predicted by tRNAscan-SE; CAU anticodon
+C2_07970W_A	tI(AAU)2	tRNA	Uncharacterized	tRNA-Ile, predicted by tRNAscan-SE; AAU anticodon
+C2_07990W_A	tA(AGC)1	tRNA	Uncharacterized	tRNA-Ala, predicted by tRNAscan-SE; AGC anticodon
+C2_09200W_A	tP(UGG)2	tRNA	Uncharacterized	tRNA-Pro, predicted by tRNAscan-SE; UGG anticodon
+C2_10490C_A	tV(UAC)1	tRNA	Uncharacterized	tRNA-Val, predicted by tRNAscan-SE; UAC anticodon
+C2_10500W_A	tF(GAA)4	tRNA	Uncharacterized	tRNA-Phe, predicted by tRNAscan-SE; GAA anticodon; has atypical tertiary T15A48 basepair (rather than R15Y48 basepair)
+C3_00970W_A	tG(UCC)1	tRNA	Uncharacterized	tRNA-Gly, predicted by tRNAscan-SE; UCC anticodon
+C3_01240C_A	tR(CCU)1	tRNA	Uncharacterized	tRNA-Arg, predicted by tRNAscan-SE; CCU anticodon
+C3_01840C_A	tV(AAC)2	tRNA	Uncharacterized	tRNA-Val, predicted by tRNAscan-SE; AAC anticodon
+C3_01870C_A	tK(UUU)1	tRNA	Uncharacterized	tRNA-Lys, predicted by tRNAscan-SE; UUU anticodon
+C3_01920C_A	tY(GUA)2	tRNA	Uncharacterized	tRNA-Tyr, predicted by tRNAscan-SE; GUA anticodon
+C3_02050C_A	tE(UUC)2	tRNA	Uncharacterized	tRNA-Glu, predicted by tRNAscan-SE; UUC anticodon
+C3_02520W_A	tM(CAU)1	tRNA	Uncharacterized	tRNA-Met, predicted by tRNAscan-SE; CAU anticodon
+C3_02730C_A	tF(GAA)1	tRNA	Uncharacterized	tRNA-Phe, predicted by tRNAscan-SE; GAA anticodon; has atypical tertiary T15A48 basepair (rather than R15Y48 basepair)
+C3_02740C_A	tR(UCU)1	tRNA	Uncharacterized	tRNA-Arg, predicted by tRNAscan-SE; UCU anticodon
+C3_03220C_A	tK(CUU)1	tRNA	Uncharacterized	tRNA-Lys, predicted by tRNAscan-SE; CUU anticodon
+C3_03350W_A	tE(UUC)1	tRNA	Uncharacterized	tRNA-Glu, predicted by tRNAscan-SE; UUC anticodon
+C3_04010C_A	tE(UUC)6	tRNA	Uncharacterized	tRNA-Glu, predicted by tRNAscan-SE; UUC anticodon
+C3_04050W_A	tA(AGC)2	tRNA	Uncharacterized	tRNA-Ala, predicted by tRNAscan-SE; AGC anticodon
+C3_04850C_A	tK(CUU)2	tRNA	Uncharacterized	tRNA-Lys, predicted by tRNAscan-SE; CUU anticodon
+C3_05480C_A	tV(AAC)5	tRNA	Uncharacterized	tRNA-Val, predicted by tRNAscan-SE; AAC anticodon
+C3_05490C_A	tV(AAC)6	tRNA	Uncharacterized	tRNA-Val, predicted by tRNAscan-SE; AAC anticodon
+C3_06460C_A	tH(GUG)3	tRNA	Uncharacterized	tRNA-His, predicted by tRNAscan-SE; GUG anticodon
+C3_06840C_A	tW(CCA)2	tRNA	Uncharacterized	tRNA-Trp, predicted by tRNAscan-SE; CCA anticodon
+C3_06960C_A	tY(GUA)3	tRNA	Uncharacterized	tRNA-Tyr, predicted by tRNAscan-SE; GUA anticodon
+C3_07520W_A	tR(UCU)5	tRNA	Uncharacterized	tRNA-Arg, predicted by tRNAscan-SE; UCU anticodon
+C3_07530W_A	tF(GAA)5	tRNA	Uncharacterized	tRNA-Phe, predicted by tRNAscan-SE; GAA anticodon; has atypical tertiary T15A48 basepair (rather than R15Y48 basepair)
+C4_00550C_A	tG(CCC)1	tRNA	Uncharacterized	tRNA-Gly, predicted by tRNAscan-SE; CCC anticodon
+C4_00870W_A	tG(UCC)2	tRNA	Uncharacterized	tRNA-Gly, predicted by tRNAscan-SE; UCC anticodon
+C4_00900C_A	tG(GCC)5	tRNA	Uncharacterized	tRNA-Gly, predicted by tRNAscan-SE; GCC anticodon
+C4_00930W_A	tG(GCC)4	tRNA	Uncharacterized	tRNA-Gly, predicted by tRNAscan-SE; GCC anticodon
+C4_01110W_A	tD(GUC)6	tRNA	Uncharacterized	tRNA-Asp, predicted by tRNAscan-SE; GUC anticodon
+C4_01210C_A	tS(UGA)3	tRNA	Uncharacterized	tRNA-Ser, predicted by tRNAscan-SE; UGA anticodon
+C4_03010W_A	tT(UGU)1	tRNA	Uncharacterized	tRNA-Thr, predicted by tRNAscan-SE; UGU anticodon
+C4_03610C_A	tQ(UUG)1	tRNA	Uncharacterized	tRNA-Gln, predicted by tRNAscan-SE; UUG anticodon
+C4_03630C_A	tG(GCC)2	tRNA	Uncharacterized	tRNA-Gly, predicted by tRNAscan-SE; GCC anticodon
+C4_03640C_A	tD(GUC)4	tRNA	Uncharacterized	tRNA-Asp, predicted by tRNAscan-SE; GUC anticodon
+C4_03650W_A	tD(GUC)3	tRNA	Uncharacterized	tRNA-Asp, predicted by tRNAscan-SE; GUC anticodon
+C4_03660W_A	tD(GUC)2	tRNA	Uncharacterized	tRNA-Asp, predicted by tRNAscan-SE; GUC anticodon
+C4_04680C_A	tQ(UUG)5	tRNA	Uncharacterized	tRNA-Gln, predicted by tRNAscan-SE; UUG anticodon
+C4_04690C_A	tQ(UUG)4	tRNA	Uncharacterized	tRNA-Gln, predicted by tRNAscan-SE; UUG anticodon
+C4_04740W_A	tI(AAU)4	tRNA	Uncharacterized	tRNA-Ile, predicted by tRNAscan-SE; AAU anticodon
+C4_05950C_A	tT(UGU)2	tRNA	Uncharacterized	tRNA-Thr, predicted by tRNAscan-SE; UGU anticodon
+C4_05990W_A	tS(UGA)2	tRNA	Uncharacterized	tRNA-Ser, predicted by tRNAscan-SE; UGA anticodon
+C5_00360C_A	tS(CAG)1	tRNA	Verified	tRNA-Ser, predicted by tRNAscan-SE; CAG anticodon; responsible for the decoding of CUG as Ser, rather than the usual Leu; more similar to other Ser tRNAs than to Leu tRNAs in hemiascomycetes; has atypical G at position 33
+C5_00960W_A	tE(UUC)4	tRNA	Uncharacterized	tRNA-Glu, predicted by tRNAscan-SE; UUC anticodon
+C5_00970W_A	tE(UUC)3	tRNA	Uncharacterized	tRNA-Glu, predicted by tRNAscan-SE; UUC anticodon
+C5_00990W_A	tQ(CUG)1	tRNA	Uncharacterized	tRNA-Gln, predicted by tRNAscan-SE; CUG anticodon
+C5_03420W_A	tE(UUC)5	tRNA	Uncharacterized	tRNA-Glu, predicted by tRNAscan-SE; UUC anticodon
+C5_04760W_A	tA(AGC)5	tRNA	Uncharacterized	tRNA-Ala, predicted by tRNAscan-SE; AGC anticodon
+C6_00060W_A	tL(CAA)5	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; CAA anticodon
+C6_01800W_A	tA(UGC)1	tRNA	Uncharacterized	tRNA-Ala, predicted by tRNAscan-SE; UGC anticodon
+C6_03870C_A	tA(UGC)2	tRNA	Uncharacterized	tRNA-Ala, predicted by tRNAscan-SE; UGC anticodon
+C6_04460W_A	tL(CAA)3	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; CAA anticodon
+C7_03950C_A	tL(UAA)5	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; UAA anticodon
+CM_00020W	tA(UGC)3mt	tRNA	Uncharacterized	Mitochondrial alanine tRNA, predicted by tRNAscan-SE; UGC anticodon
+CM_00040W	tN(GUU)5mt	tRNA	Uncharacterized	Mitochondrial asparagine tRNA, predicted by tRNAscan-SE; GUU anticodon
+CM_00080C	tK(UUU)6mt	tRNA	Uncharacterized	Mitochondrial lysine tRNA, predicted by tRNAscan-SE; UUU anticodon; one of two lysine tRNAs encoded on the mitochondrial genome
+CM_00090W	tL(UAA)6mt	tRNA	Uncharacterized	Mitochondrial leucine tRNA, predicted by tRNAscan-SE; UAA anticodon; one of three leucine tRNAs encoded on the mitochondrial genome
+CM_00100W	tY(GUA)5mt	tRNA	Uncharacterized	Mitochondrial tyrosine tRNA, predicted by tRNAscan-SE; GUA anticodon; one of two tyrosine tRNAs encoded on the mitochondrial genome
+CM_00110W	tH(GUG)4mt	tRNA	Uncharacterized	Mitochondrial histidine tRNA, predicted by tRNAscan-SE; GUG anticodon; one of two histidine tRNAs encoded on the mitochondrial genome
+CM_00120W	tT(UGU)3mt	tRNA	Uncharacterized	Mitochondrial threonine tRNA, predicted by tRNAscan-SE; UGU anticodon; one of two threonine tRNAs encoded on the mitochondrial genome
+CM_00130W	tE(UUC)8mt	tRNA	Uncharacterized	Mitochondrial glutamate tRNA, predicted by tRNAscan-SE; UUC anticodon; one of two glutamate tRNAs encoded on the mitochondrial genome
+CM_00150C	tI(GAU)1mt	tRNA	Uncharacterized	Mitochondrial isoleucine tRNA, predicted by tRNAscan-SE; GAU anticodon
+CM_00180C	tP(UGG)6mt	tRNA	Uncharacterized	Mitochondrial proline tRNA, predicted by tRNAscan-SE; UGG anticodon
+CM_00190C	tC(GCA)3mt	tRNA	Uncharacterized	Mitochondrial cysteine tRNA, predicted by tRNAscan-SE; GCA anticodon
+CM_00200C	tG(UCC)3mt	tRNA	Uncharacterized	Mitochondrial glycine tRNA, predicted by tRNAscan-SE; UCC anticodon
+CM_00260W	tR(UCU)6mt	tRNA	Uncharacterized	Mitochondrial arginine tRNA, predicted by tRNAscan-SE; UCU anticodon; one of two arginine tRNAs encoded on the mitochondrial genome
+CM_00270W	tV(UAC)2mt	tRNA	Uncharacterized	Mitochondrial valine tRNA, predicted by tRNAscan-SE; UAC anticodon
+CM_00280W	tW(UCA)1mt	tRNA	Uncharacterized	Mitochondrial tryptophan tRNA, predicted by tRNAscan-SE; UCA anticodon
+CM_00290W	tF(GAA)6mt	tRNA	Uncharacterized	Mitochondrial phenylalanine tRNA, predicted by tRNAscan-SE; GAA anticodon
+CM_00300W	tR(ACG)3mt	tRNA	Uncharacterized	Mitochondrial arginine tRNA, predicted by tRNAscan-SE; ACG anticodon; one of two arginine tRNAs encoded on the mitochondrial genome
+CM_00350W	tM(CAU)5mt	tRNA	Uncharacterized	Mitochondrial methionine tRNA, predicted by tRNAscan-SE; CAU anticodon; one of two methionine tRNAs encoded on the mitochondrial genome
+CM_00390W	tQ(UUG)6mt	tRNA	Uncharacterized	Mitochondrial glutamine tRNA, predicted by tRNAscan-SE; UUG anticodon
+CM_00400W	tD(GUC)8mt	tRNA	Uncharacterized	Mitochondrial aspartate tRNA, predicted by tRNAscan-SE; GUC anticodon
+CM_00410W	tS(GCU)3mt	tRNA	Uncharacterized	Mitochondrial serine tRNA, predicted by tRNAscan-SE; GCU anticodon
+CM_00420W	tS(UGA)4mt	tRNA	Uncharacterized	Mitochondrial serine tRNA, predicted by tRNAscan-SE; UGA anticodon; one of two serine tRNAs encoded on the mitochondrial genome
+CM_00430W	tL(UAG)1mt	tRNA	Uncharacterized	Mitochondrial leucine tRNA, predicted by tRNAscan-SE; UAG anticodon; one of three leucine tRNAs encoded on the mitochondrial genome
+CM_00450W	tM(CAU)6mt	tRNA	Uncharacterized	Mitochondrial methionine tRNA, predicted by tRNAscan-SE; CAU anticodon; one of two methionine tRNAs encoded on the mitochondrial genome
+CM_00460C	tE(UUC)9mt	tRNA	Uncharacterized	Mitochondrial glutamate tRNA, predicted by tRNAscan-SE; UUC anticodon; one of two glutamate tRNAs encoded on the mitochondrial genome
+CM_00470C	tT(UGU)4mt	tRNA	Uncharacterized	Mitochondrial threonine tRNA, predicted by tRNAscan-SE; UGU anticodon; one of two threonine tRNAs encoded on the mitochondrial genome
+CM_00480C	tH(GUG)5mt	tRNA	Uncharacterized	Mitochondrial histidine tRNA, predicted by tRNAscan-SE; GUG anticodon; one of two histidine tRNAs encoded on the mitochondrial genome
+CM_00490C	tY(GUA)6mt	tRNA	Uncharacterized	Mitochondrial tyrosine tRNA, predicted by tRNAscan-SE; GUA anticodon; one of two tyrosine tRNAs encoded on the mitochondrial genome
+CM_00500C	tL(UAA)7mt	tRNA	Uncharacterized	Mitochondrial leucine tRNA, predicted by tRNAscan-SE; UAA anticodon; one of three leucine tRNAs encoded on the mitochondrial genome
+CM_00510W	tK(UUU)7mt	tRNA	Uncharacterized	Mitochondrial lysine tRNA, predicted by tRNAscan-SE; UUU anticodon; one of two lysine tRNAs encoded on the mitochondrial genome
+CR_00030W_A	tL(CAA)6	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; CAA anticodon
+CR_00730C_A	tT(AGU)3	tRNA	Uncharacterized	tRNA-Thr, predicted by tRNAscan-SE; AGU anticodon
+CR_01450C_A	tL(UAA)2	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; UAA anticodon
+CR_02080W_A	tL(AAG)1	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; AAG anticodon; has atypical G at position 32
+CR_02310C_A	tV(AAC)3	tRNA	Uncharacterized	tRNA-Val, predicted by tRNAscan-SE; AAC anticodon
+CR_04690C_A	tS(GCU)2	tRNA	Uncharacterized	tRNA-Ser, predicted by tRNAscan-SE; GCU anticodon
+CR_04700C_A	tS(GCU)1	tRNA	Uncharacterized	tRNA-Ser, predicted by tRNAscan-SE; GCU anticodon
+CR_05070W_A	tH(GUG)1	tRNA	Uncharacterized	tRNA-His, predicted by tRNAscan-SE; GUG anticodon
+CR_05400C_A	tR(ACG)2	tRNA	Uncharacterized	tRNA-Arg, predicted by tRNAscan-SE; ACG anticodon
+CR_05410C_A	tR(ACG)1	tRNA	Uncharacterized	tRNA-Arg, predicted by tRNAscan-SE; ACG anticodon
+CR_05590C_A	tC(GCA)2	tRNA	Uncharacterized	tRNA-Cys, predicted by tRNAscan-SE; GCA anticodon
+CR_05600C_A	tC(GCA)1	tRNA	Uncharacterized	tRNA-Cys, predicted by tRNAscan-SE; GCA anticodon
+CR_05810C_A	tP(UGG)5	tRNA	Uncharacterized	tRNA-Pro, predicted by tRNAscan-SE; UGG anticodon
+CR_05820C_A	tP(UGG)4	tRNA	Uncharacterized	tRNA-Pro, predicted by tRNAscan-SE; UGG anticodon
+CR_05850W_A	tV(AAC)4	tRNA	Uncharacterized	tRNA-Val, predicted by tRNAscan-SE; AAC anticodon
+CR_05870W_A	tS(AGA)3	tRNA	Uncharacterized	tRNA-Ser, predicted by tRNAscan-SE; AGA anticodon
+CR_05930C_A	tS(AGA)1	tRNA	Uncharacterized	tRNA-Ser, predicted by tRNAscan-SE; AGA anticodon
+CR_06880C_A	tS(AGA)2	tRNA	Uncharacterized	tRNA-Ser, predicted by tRNAscan-SE; AGA anticodon
+CR_07410C_A	tK(UUU)2	tRNA	Uncharacterized	tRNA-Lys, predicted by tRNAscan-SE; UUU anticodon
+CR_07880C_A	tG(GCC)1	tRNA	Uncharacterized	tRNA-Gly, predicted by tRNAscan-SE; GCC anticodon
+CR_08220C_A	tK(UUU)3	tRNA	Uncharacterized	tRNA-Lys, predicted by tRNAscan-SE; UUU anticodon
+CR_08230C_A	tK(UUU)4	tRNA	Uncharacterized	tRNA-Lys, predicted by tRNAscan-SE; UUU anticodon
+CR_08240W_A	tK(UUU)5	tRNA	Uncharacterized	tRNA-Lys, predicted by tRNAscan-SE; UUU anticodon
+CR_08390W_A	tI(AAU)5	tRNA	Uncharacterized	tRNA-Ile, predicted by tRNAscan-SE; AAU anticodon
+CR_08530C_A	tL(CAA)4	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; CAA anticodon
+CR_08730W_A	tE(UUC)7	tRNA	Uncharacterized	tRNA-Glu, predicted by tRNAscan-SE; UUC anticodon
+CR_08750C_A	tG(GCC)6	tRNA	Uncharacterized	tRNA-Gly, predicted by tRNAscan-SE; GCC anticodon
+CR_08970W_A	tM(CAU)4	tRNA	Uncharacterized	tRNA-Met, predicted by tRNAscan-SE; CAU anticodon
+CR_09450C_A	tD(GUC)7	tRNA	Uncharacterized	tRNA-Asp, predicted by tRNAscan-SE; GUC anticodon
+CR_09630W_A	tN(GUU)4	tRNA	Uncharacterized	tRNA-Asn, predicted by tRNAscan-SE; GUU anticodon
+CaalfMt18	tA(UGC)3mt	tRNA	Uncharacterized	Mitochondrial alanine tRNA, predicted by tRNAscan-SE; UGC anticodon
+CaalfMt19	tN(GUU)5mt	tRNA	Uncharacterized	Mitochondrial asparagine tRNA, predicted by tRNAscan-SE; GUU anticodon
+CaalfMt20	tK(UUU)6mt	tRNA	Uncharacterized	Mitochondrial lysine tRNA, predicted by tRNAscan-SE; UUU anticodon; one of two lysine tRNAs encoded on the mitochondrial genome
+CaalfMt21	tL(UAA)6mt	tRNA	Uncharacterized	Mitochondrial leucine tRNA, predicted by tRNAscan-SE; UAA anticodon; one of three leucine tRNAs encoded on the mitochondrial genome
+CaalfMt22	tY(GUA)5mt	tRNA	Uncharacterized	Mitochondrial tyrosine tRNA, predicted by tRNAscan-SE; GUA anticodon; one of two tyrosine tRNAs encoded on the mitochondrial genome
+CaalfMt23	tH(GUG)4mt	tRNA	Uncharacterized	Mitochondrial histidine tRNA, predicted by tRNAscan-SE; GUG anticodon; one of two histidine tRNAs encoded on the mitochondrial genome
+CaalfMt24	tT(UGU)3mt	tRNA	Uncharacterized	Mitochondrial threonine tRNA, predicted by tRNAscan-SE; UGU anticodon; one of two threonine tRNAs encoded on the mitochondrial genome
+CaalfMt25	tE(UUC)8mt	tRNA	Uncharacterized	Mitochondrial glutamate tRNA, predicted by tRNAscan-SE; UUC anticodon; one of two glutamate tRNAs encoded on the mitochondrial genome
+CaalfMt26	tI(GAU)1mt	tRNA	Uncharacterized	Mitochondrial isoleucine tRNA, predicted by tRNAscan-SE; GAU anticodon
+CaalfMt27	tP(UGG)6mt	tRNA	Uncharacterized	Mitochondrial proline tRNA, predicted by tRNAscan-SE; UGG anticodon
+CaalfMt28	tC(GCA)3mt	tRNA	Uncharacterized	Mitochondrial cysteine tRNA, predicted by tRNAscan-SE; GCA anticodon
+CaalfMt29	tG(UCC)3mt	tRNA	Uncharacterized	Mitochondrial glycine tRNA, predicted by tRNAscan-SE; UCC anticodon
+CaalfMt30	tR(UCU)6mt	tRNA	Uncharacterized	Mitochondrial arginine tRNA, predicted by tRNAscan-SE; UCU anticodon; one of two arginine tRNAs encoded on the mitochondrial genome
+CaalfMt31	tV(UAC)2mt	tRNA	Uncharacterized	Mitochondrial valine tRNA, predicted by tRNAscan-SE; UAC anticodon
+CaalfMt32	tW(UCA)1mt	tRNA	Uncharacterized	Mitochondrial tryptophan tRNA, predicted by tRNAscan-SE; UCA anticodon
+CaalfMt33	tF(GAA)6mt	tRNA	Uncharacterized	Mitochondrial phenylalanine tRNA, predicted by tRNAscan-SE; GAA anticodon
+CaalfMt34	tR(ACG)3mt	tRNA	Uncharacterized	Mitochondrial arginine tRNA, predicted by tRNAscan-SE; ACG anticodon; one of two arginine tRNAs encoded on the mitochondrial genome
+CaalfMt35	tM(CAU)5mt	tRNA	Uncharacterized	Mitochondrial methionine tRNA, predicted by tRNAscan-SE; CAU anticodon; one of two methionine tRNAs encoded on the mitochondrial genome
+CaalfMt36	tQ(UUG)6mt	tRNA	Uncharacterized	Mitochondrial glutamine tRNA, predicted by tRNAscan-SE; UUG anticodon
+CaalfMt37	tD(GUC)8mt	tRNA	Uncharacterized	Mitochondrial aspartate tRNA, predicted by tRNAscan-SE; GUC anticodon
+CaalfMt38	tS(GCU)3mt	tRNA	Uncharacterized	Mitochondrial serine tRNA, predicted by tRNAscan-SE; GCU anticodon
+CaalfMt39	tS(UGA)4mt	tRNA	Uncharacterized	Mitochondrial serine tRNA, predicted by tRNAscan-SE; UGA anticodon; one of two serine tRNAs encoded on the mitochondrial genome
+CaalfMt40	tL(UAG)1mt	tRNA	Uncharacterized	Mitochondrial leucine tRNA, predicted by tRNAscan-SE; UAG anticodon; one of three leucine tRNAs encoded on the mitochondrial genome
+CaalfMt41	tM(CAU)6mt	tRNA	Uncharacterized	Mitochondrial methionine tRNA, predicted by tRNAscan-SE; CAU anticodon; one of two methionine tRNAs encoded on the mitochondrial genome
+CaalfMt42	tE(UUC)9mt	tRNA	Uncharacterized	Mitochondrial glutamate tRNA, predicted by tRNAscan-SE; UUC anticodon; one of two glutamate tRNAs encoded on the mitochondrial genome
+CaalfMt43	tT(UGU)4mt	tRNA	Uncharacterized	Mitochondrial threonine tRNA, predicted by tRNAscan-SE; UGU anticodon; one of two threonine tRNAs encoded on the mitochondrial genome
+CaalfMt44	tH(GUG)5mt	tRNA	Uncharacterized	Mitochondrial histidine tRNA, predicted by tRNAscan-SE; GUG anticodon; one of two histidine tRNAs encoded on the mitochondrial genome
+CaalfMt45	tY(GUA)6mt	tRNA	Uncharacterized	Mitochondrial tyrosine tRNA, predicted by tRNAscan-SE; GUA anticodon; one of two tyrosine tRNAs encoded on the mitochondrial genome
+CaalfMt46	tL(UAA)7mt	tRNA	Uncharacterized	Mitochondrial leucine tRNA, predicted by tRNAscan-SE; UAA anticodon; one of three leucine tRNAs encoded on the mitochondrial genome
+CaalfMt47	tK(UUU)7mt	tRNA	Uncharacterized	Mitochondrial lysine tRNA, predicted by tRNAscan-SE; UUU anticodon; one of two lysine tRNAs encoded on the mitochondrial genome
+tA(AGC)1	tA(AGC)1	tRNA	Uncharacterized	tRNA-Ala, predicted by tRNAscan-SE; AGC anticodon
+tA(AGC)2	tA(AGC)2	tRNA	Uncharacterized	tRNA-Ala, predicted by tRNAscan-SE; AGC anticodon
+tA(AGC)3	tA(AGC)3	tRNA	Uncharacterized	tRNA-Ala, predicted by tRNAscan-SE; AGC anticodon
+tA(AGC)4	tA(AGC)4	tRNA	Uncharacterized	tRNA-Ala, predicted by tRNAscan-SE; AGC anticodon
+tA(AGC)5	tA(AGC)5	tRNA	Uncharacterized	tRNA-Ala, predicted by tRNAscan-SE; AGC anticodon
+tA(AGC)7	tA(AGC)7	tRNA	Uncharacterized	tRNA-Ala, predicted by tRNAscan-SE; AGC anticodon
+tA(UGC)1	tA(UGC)1	tRNA	Uncharacterized	tRNA-Ala, predicted by tRNAscan-SE; UGC anticodon
+tA(UGC)2	tA(UGC)2	tRNA	Uncharacterized	tRNA-Ala, predicted by tRNAscan-SE; UGC anticodon
+tC(GCA)1	tC(GCA)1	tRNA	Uncharacterized	tRNA-Cys, predicted by tRNAscan-SE; GCA anticodon
+tC(GCA)2	tC(GCA)2	tRNA	Uncharacterized	tRNA-Cys, predicted by tRNAscan-SE; GCA anticodon
+tD(GUC)2	tD(GUC)2	tRNA	Uncharacterized	tRNA-Asp, predicted by tRNAscan-SE; GUC anticodon
+tD(GUC)3	tD(GUC)3	tRNA	Uncharacterized	tRNA-Asp, predicted by tRNAscan-SE; GUC anticodon
+tD(GUC)4	tD(GUC)4	tRNA	Uncharacterized	tRNA-Asp, predicted by tRNAscan-SE; GUC anticodon
+tD(GUC)5	tD(GUC)5	tRNA	Uncharacterized	tRNA-Asp, predicted by tRNAscan-SE; GUC anticodon
+tD(GUC)6	tD(GUC)6	tRNA	Uncharacterized	tRNA-Asp, predicted by tRNAscan-SE; GUC anticodon
+tD(GUC)7	tD(GUC)7	tRNA	Uncharacterized	tRNA-Asp, predicted by tRNAscan-SE; GUC anticodon
+tE(CUC)1	tE(CUC)1	tRNA	Uncharacterized	tRNA-Glu, predicted by tRNAscan-SE; CUC anticodon
+tE(UUC)1	tE(UUC)1	tRNA	Uncharacterized	tRNA-Glu, predicted by tRNAscan-SE; UUC anticodon
+tE(UUC)2	tE(UUC)2	tRNA	Uncharacterized	tRNA-Glu, predicted by tRNAscan-SE; UUC anticodon
+tE(UUC)3	tE(UUC)3	tRNA	Uncharacterized	tRNA-Glu, predicted by tRNAscan-SE; UUC anticodon
+tE(UUC)4	tE(UUC)4	tRNA	Uncharacterized	tRNA-Glu, predicted by tRNAscan-SE; UUC anticodon
+tE(UUC)5	tE(UUC)5	tRNA	Uncharacterized	tRNA-Glu, predicted by tRNAscan-SE; UUC anticodon
+tE(UUC)6	tE(UUC)6	tRNA	Uncharacterized	tRNA-Glu, predicted by tRNAscan-SE; UUC anticodon
+tE(UUC)7	tE(UUC)7	tRNA	Uncharacterized	tRNA-Glu, predicted by tRNAscan-SE; UUC anticodon
+tF(GAA)1	tF(GAA)1	tRNA	Uncharacterized	tRNA-Phe, predicted by tRNAscan-SE; GAA anticodon; has atypical tertiary T15A48 basepair (rather than R15Y48 basepair)
+tF(GAA)2	tF(GAA)2	tRNA	Uncharacterized	tRNA-Phe, predicted by tRNAscan-SE; GAA anticodon; has atypical tertiary T15A48 basepair (rather than R15Y48 basepair)
+tF(GAA)3	tF(GAA)3	tRNA	Uncharacterized	tRNA-Phe, predicted by tRNAscan-SE; GAA anticodon; has atypical tertiary T15A48 basepair (rather than R15Y48 basepair)
+tF(GAA)4	tF(GAA)4	tRNA	Uncharacterized	tRNA-Phe, predicted by tRNAscan-SE; GAA anticodon; has atypical tertiary T15A48 basepair (rather than R15Y48 basepair)
+tF(GAA)5	tF(GAA)5	tRNA	Uncharacterized	tRNA-Phe, predicted by tRNAscan-SE; GAA anticodon; has atypical tertiary T15A48 basepair (rather than R15Y48 basepair)
+tG(CCC)1	tG(CCC)1	tRNA	Uncharacterized	tRNA-Gly, predicted by tRNAscan-SE; CCC anticodon
+tG(GCC)1	tG(GCC)1	tRNA	Uncharacterized	tRNA-Gly, predicted by tRNAscan-SE; GCC anticodon
+tG(GCC)2	tG(GCC)2	tRNA	Uncharacterized	tRNA-Gly, predicted by tRNAscan-SE; GCC anticodon
+tG(GCC)3	tG(GCC)3	tRNA	Uncharacterized	tRNA-Gly, predicted by tRNAscan-SE; GCC anticodon
+tG(GCC)4	tG(GCC)4	tRNA	Uncharacterized	tRNA-Gly, predicted by tRNAscan-SE; GCC anticodon
+tG(GCC)5	tG(GCC)5	tRNA	Uncharacterized	tRNA-Gly, predicted by tRNAscan-SE; GCC anticodon
+tG(GCC)6	tG(GCC)6	tRNA	Uncharacterized	tRNA-Gly, predicted by tRNAscan-SE; GCC anticodon
+tG(UCC)1	tG(UCC)1	tRNA	Uncharacterized	tRNA-Gly, predicted by tRNAscan-SE; UCC anticodon
+tG(UCC)2	tG(UCC)2	tRNA	Uncharacterized	tRNA-Gly, predicted by tRNAscan-SE; UCC anticodon
+tH(GUG)1	tH(GUG)1	tRNA	Uncharacterized	tRNA-His, predicted by tRNAscan-SE; GUG anticodon
+tH(GUG)3	tH(GUG)3	tRNA	Uncharacterized	tRNA-His, predicted by tRNAscan-SE; GUG anticodon
+tI(AAU)1	tI(AAU)1	tRNA	Uncharacterized	tRNA-Ile, predicted by tRNAscan-SE; AAU anticodon
+tI(AAU)2	tI(AAU)2	tRNA	Uncharacterized	tRNA-Ile, predicted by tRNAscan-SE; AAU anticodon
+tI(AAU)3	tI(AAU)3	tRNA	Uncharacterized	tRNA-Ile, predicted by tRNAscan-SE; AAU anticodon
+tI(AAU)4	tI(AAU)4	tRNA	Uncharacterized	tRNA-Ile, predicted by tRNAscan-SE; AAU anticodon
+tI(AAU)5	tI(AAU)5	tRNA	Uncharacterized	tRNA-Ile, predicted by tRNAscan-SE; AAU anticodon
+tI(UAU)1	tI(UAU)1	tRNA	Uncharacterized	tRNA-Ile, predicted by tRNAscan-SE; UAU anticodon
+tK(CUU)1	tK(CUU)1	tRNA	Uncharacterized	tRNA-Lys, predicted by tRNAscan-SE; CUU anticodon
+tK(CUU)2	tK(CUU)2	tRNA	Uncharacterized	tRNA-Lys, predicted by tRNAscan-SE; CUU anticodon
+tK(UUU)1	tK(UUU)1	tRNA	Uncharacterized	tRNA-Lys, predicted by tRNAscan-SE; UUU anticodon
+tK(UUU)2	tK(UUU)2	tRNA	Uncharacterized	tRNA-Lys, predicted by tRNAscan-SE; UUU anticodon
+tK(UUU)3	tK(UUU)3	tRNA	Uncharacterized	tRNA-Lys, predicted by tRNAscan-SE; UUU anticodon
+tK(UUU)4	tK(UUU)4	tRNA	Uncharacterized	tRNA-Lys, predicted by tRNAscan-SE; UUU anticodon
+tK(UUU)5	tK(UUU)5	tRNA	Uncharacterized	tRNA-Lys, predicted by tRNAscan-SE; UUU anticodon
+tL(AAG)1	tL(AAG)1	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; AAG anticodon; has atypical G at position 32
+tL(AAG)2	tL(AAG)2	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; AAG anticodon; has atypical G at position 32
+tL(CAA)1	tL(CAA)1	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; CAA anticodon
+tL(CAA)2	tL(CAA)2	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; CAA anticodon
+tL(CAA)3	tL(CAA)3	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; CAA anticodon
+tL(CAA)4	tL(CAA)4	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; CAA anticodon
+tL(CAA)5	tL(CAA)5	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; CAA anticodon
+tL(CAA)6	tL(CAA)6	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; CAA anticodon
+tL(UAA)1	tL(UAA)1	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; UAA anticodon
+tL(UAA)2	tL(UAA)2	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; UAA anticodon
+tL(UAA)3	tL(UAA)3	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; UAA anticodon
+tL(UAA)4	tL(UAA)4	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; UAA anticodon
+tL(UAA)5	tL(UAA)5	tRNA	Uncharacterized	tRNA-Leu, predicted by tRNAscan-SE; UAA anticodon
+tM(CAU)1	tM(CAU)1	tRNA	Uncharacterized	tRNA-Met, predicted by tRNAscan-SE; CAU anticodon
+tM(CAU)2	tM(CAU)2	tRNA	Uncharacterized	tRNA-Met, predicted by tRNAscan-SE; CAU anticodon
+tM(CAU)3	tM(CAU)3	tRNA	Uncharacterized	tRNA-Met, predicted by tRNAscan-SE; CAU anticodon
+tM(CAU)4	tM(CAU)4	tRNA	Uncharacterized	tRNA-Met, predicted by tRNAscan-SE; CAU anticodon
+tN(GUU)1	tN(GUU)1	tRNA	Uncharacterized	tRNA-Asn, predicted by tRNAscan-SE; GUU anticodon
+tN(GUU)2	tN(GUU)2	tRNA	Uncharacterized	tRNA-Asn, predicted by tRNAscan-SE; GUU anticodon
+tN(GUU)3	tN(GUU)3	tRNA	Uncharacterized	tRNA-Asn, predicted by tRNAscan-SE; GUU anticodon
+tN(GUU)4	tN(GUU)4	tRNA	Uncharacterized	tRNA-Asn, predicted by tRNAscan-SE; GUU anticodon
+tP(AGG)1	tP(AGG)1	tRNA	Uncharacterized	tRNA-Pro, predicted by tRNAscan-SE; AGG anticodon
+tP(UGG)1	tP(UGG)1	tRNA	Uncharacterized	tRNA-Pro, predicted by tRNAscan-SE; UGG anticodon
+tP(UGG)2	tP(UGG)2	tRNA	Uncharacterized	tRNA-Pro, predicted by tRNAscan-SE; UGG anticodon
+tP(UGG)3	tP(UGG)3	tRNA	Uncharacterized	tRNA-Pro, predicted by tRNAscan-SE; UGG anticodon
+tP(UGG)4	tP(UGG)4	tRNA	Uncharacterized	tRNA-Pro, predicted by tRNAscan-SE; UGG anticodon
+tP(UGG)5	tP(UGG)5	tRNA	Uncharacterized	tRNA-Pro, predicted by tRNAscan-SE; UGG anticodon
+tQ(CUG)1	tQ(CUG)1	tRNA	Uncharacterized	tRNA-Gln, predicted by tRNAscan-SE; CUG anticodon
+tQ(UUG)1	tQ(UUG)1	tRNA	Uncharacterized	tRNA-Gln, predicted by tRNAscan-SE; UUG anticodon
+tQ(UUG)3	tQ(UUG)3	tRNA	Uncharacterized	tRNA-Gln, predicted by tRNAscan-SE; UUG anticodon
+tQ(UUG)4	tQ(UUG)4	tRNA	Uncharacterized	tRNA-Gln, predicted by tRNAscan-SE; UUG anticodon
+tQ(UUG)5	tQ(UUG)5	tRNA	Uncharacterized	tRNA-Gln, predicted by tRNAscan-SE; UUG anticodon
+tR(ACG)1	tR(ACG)1	tRNA	Uncharacterized	tRNA-Arg, predicted by tRNAscan-SE; ACG anticodon
+tR(ACG)2	tR(ACG)2	tRNA	Uncharacterized	tRNA-Arg, predicted by tRNAscan-SE; ACG anticodon
+tR(CCG)1	tR(CCG)1	tRNA	Uncharacterized	tRNA-Arg, predicted by tRNAscan-SE; CCG anticodon
+tR(CCU)1	tR(CCU)1	tRNA	Uncharacterized	tRNA-Arg, predicted by tRNAscan-SE; CCU anticodon
+tR(UCU)1	tR(UCU)1	tRNA	Uncharacterized	tRNA-Arg, predicted by tRNAscan-SE; UCU anticodon
+tR(UCU)2	tR(UCU)2	tRNA	Uncharacterized	tRNA-Arg, predicted by tRNAscan-SE; UCU anticodon
+tR(UCU)3	tR(UCU)3	tRNA	Uncharacterized	tRNA-Arg, predicted by tRNAscan-SE; UCU anticodon
+tR(UCU)4	tR(UCU)4	tRNA	Uncharacterized	tRNA-Arg, predicted by tRNAscan-SE; UCU anticodon
+tR(UCU)5	tR(UCU)5	tRNA	Uncharacterized	tRNA-Arg, predicted by tRNAscan-SE; UCU anticodon
+tS(AGA)1	tS(AGA)1	tRNA	Uncharacterized	tRNA-Ser, predicted by tRNAscan-SE; AGA anticodon
+tS(AGA)2	tS(AGA)2	tRNA	Uncharacterized	tRNA-Ser, predicted by tRNAscan-SE; AGA anticodon
+tS(AGA)3	tS(AGA)3	tRNA	Uncharacterized	tRNA-Ser, predicted by tRNAscan-SE; AGA anticodon
+tS(AGA)4	tS(AGA)4	tRNA	Uncharacterized	tRNA-Ser, predicted by tRNAscan-SE; AGA anticodon
+tS(CAG)1	tS(CAG)1	tRNA	Verified	tRNA-Ser, predicted by tRNAscan-SE; CAG anticodon; responsible for the decoding of CUG as Ser, rather than the usual Leu; more similar to other Ser tRNAs than to Leu tRNAs in hemiascomycetes; has atypical G at position 33
+tS(CGA)1	tS(CGA)1	tRNA	Uncharacterized	tRNA-Ser, predicted by tRNAscan-SE; CGA anticodon
+tS(GCU)1	tS(GCU)1	tRNA	Uncharacterized	tRNA-Ser, predicted by tRNAscan-SE; GCU anticodon
+tS(GCU)2	tS(GCU)2	tRNA	Uncharacterized	tRNA-Ser, predicted by tRNAscan-SE; GCU anticodon
+tS(UGA)1	tS(UGA)1	tRNA	Uncharacterized	tRNA-Ser, predicted by tRNAscan-SE; UGA anticodon
+tS(UGA)2	tS(UGA)2	tRNA	Uncharacterized	tRNA-Ser, predicted by tRNAscan-SE; UGA anticodon
+tS(UGA)3	tS(UGA)3	tRNA	Uncharacterized	tRNA-Ser, predicted by tRNAscan-SE; UGA anticodon
+tT(AGU)1	tT(AGU)1	tRNA	Uncharacterized	tRNA-Thr, predicted by tRNAscan-SE; AGU anticodon
+tT(AGU)3	tT(AGU)3	tRNA	Uncharacterized	tRNA-Thr, predicted by tRNAscan-SE; AGU anticodon
+tT(AGU)4	tT(AGU)4	tRNA	Uncharacterized	tRNA-Thr, predicted by tRNAscan-SE; AGU anticodon
+tT(AGU)6	tT(AGU)6	tRNA	Uncharacterized	tRNA-Thr, predicted by tRNAscan-SE; AGU anticodon
+tT(CGU)1	tT(CGU)1	tRNA	Uncharacterized	tRNA-Thr, predicted by tRNAscan-SE; CGU anticodon
+tT(UGU)1	tT(UGU)1	tRNA	Uncharacterized	tRNA-Thr, predicted by tRNAscan-SE; UGU anticodon
+tT(UGU)2	tT(UGU)2	tRNA	Uncharacterized	tRNA-Thr, predicted by tRNAscan-SE; UGU anticodon
+tV(AAC)1	tV(AAC)1	tRNA	Uncharacterized	tRNA-Val, predicted by tRNAscan-SE; AAC anticodon
+tV(AAC)2	tV(AAC)2	tRNA	Uncharacterized	tRNA-Val, predicted by tRNAscan-SE; AAC anticodon
+tV(AAC)3	tV(AAC)3	tRNA	Uncharacterized	tRNA-Val, predicted by tRNAscan-SE; AAC anticodon
+tV(AAC)4	tV(AAC)4	tRNA	Uncharacterized	tRNA-Val, predicted by tRNAscan-SE; AAC anticodon
+tV(AAC)5	tV(AAC)5	tRNA	Uncharacterized	tRNA-Val, predicted by tRNAscan-SE; AAC anticodon
+tV(AAC)6	tV(AAC)6	tRNA	Uncharacterized	tRNA-Val, predicted by tRNAscan-SE; AAC anticodon
+tV(CAC)1	tV(CAC)1	tRNA	Uncharacterized	tRNA-Val, predicted by tRNAscan-SE; CAC anticodon
+tV(UAC)1	tV(UAC)1	tRNA	Uncharacterized	tRNA-Val, predicted by tRNAscan-SE; UAC anticodon
+tW(CCA)1	tW(CCA)1	tRNA	Uncharacterized	tRNA-Trp, predicted by tRNAscan-SE; CCA anticodon
+tW(CCA)2	tW(CCA)2	tRNA	Uncharacterized	tRNA-Trp, predicted by tRNAscan-SE; CCA anticodon
+tY(GUA)1	tY(GUA)1	tRNA	Uncharacterized	tRNA-Tyr, predicted by tRNAscan-SE; GUA anticodon
+tY(GUA)2	tY(GUA)2	tRNA	Uncharacterized	tRNA-Tyr, predicted by tRNAscan-SE; GUA anticodon
+tY(GUA)3	tY(GUA)3	tRNA	Uncharacterized	tRNA-Tyr, predicted by tRNAscan-SE; GUA anticodon
+tY(GUA)4	tY(GUA)4	tRNA	Uncharacterized	tRNA-Tyr, predicted by tRNAscan-SE; GUA anticodon
