@@ -5,7 +5,7 @@ library(data.table)
 #variants <- read_excel("variants.xlsx")
 #View(variants)
 
-variants <- read.table("variants.csv", sep = ";", header = T)
+variants <- read.table("relevant_variants.tsv", sep = "\t", header = T)
 Descriptions <- read.table("DDescriptions.tsv",sep = "\t")
 
 
@@ -57,6 +57,8 @@ dc <- dd[order(rowSums(dd),decreasing = F),order(colSums(dd),decreasing = F)]
 
 heatmap(dc,Rowv=NA,Colv = NA,col = c("lightgray", "steelblue"),scale = "none")
 
+
+
 #teste
 ee <- dc[,1:90]
 heatmap(ee,Rowv=NA,Colv = NA,col = c("lightgray", "steelblue"),scale = "none")
@@ -76,7 +78,7 @@ library(data.table)
 #inputing tabeles
 
 #variants <- read_excel("variants.xlsx")
-variants <- read.table("variantes_rel", sep = "\t", header = T)
+variants <- read.table("relevant_variants.tsv", sep = "\t", header = T)
 Descriptions <- read.table("Descriprions.tsv",sep = "\t",header = T)
 
 ui <- fluidPage(
