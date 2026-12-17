@@ -45,6 +45,8 @@ cc <- cc[cc$Impact %in% input$impacts,]
 matches <- match(cc$Gene_name , Descriptions[,1] , nomatch = 27)
 cc <- cbind(cc , "descriptions" = as.character(Descriptions[matches,2]))
 
+
+cc$Gene_name <- factor(cc$Gene_name, levels = unique(variants$Gene_name))
 View(cc)
 
 dd <- table(cc$strain,cc$Gene_name)
@@ -53,11 +55,11 @@ dd <- table(cc$strain,cc$Gene_name)
 dd <- +( dd > 0)
 
 #ordena os genes e as strains para aprecerem no heatmap
-dc <- dd[order(rowSums(dd),decreasing = F),order(colSums(dd),decreasing = F)]
+dc <- dd[order(rowSums(dd),decreasing = T),order(colSums(dd),decreasing = T)]
 
 heatmap(dc,Rowv=NA,Colv = NA,col = c("lightgray", "steelblue"),scale = "none")
 
-
+colSums(dd) |> sort(decreasing = T)
 
 #teste
 ee <- dc[,1:90]
