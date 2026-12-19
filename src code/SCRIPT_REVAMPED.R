@@ -1,6 +1,6 @@
 #building another table 2 
 
-library(readxl)
+#library(readxl)
 library(data.table)
 #variants <- read_excel("variants.xlsx")
 #View(variants)
@@ -18,12 +18,24 @@ xx <- melt.data.table(as.data.table(variants[,]),
                       variable.name = "strain" ,
                       value.name = c("GT","AD","DP")
                       )
+
 index <- grepv("_GT$",names(variants))
 index <- gsub("...$", "",index)
 levels(xx$strain) <- index
 xx <- xx[,c(2,3,5,6,7,4)]
 
-debug2 <- function(){
+filter1 <- function(){
+  input <- c()
+  input$impacts <- c(
+    "HIGH"
+    #"MODERATE"
+  )
+  input$genot <- c("1/1",
+                   "0/1"
+  )
+  return(input)
+} # High 1/1 + 0/1 (so existem heterozigotico 0/1)
+filter2 <- function(){
   input <- c()
   input$impacts <- c(
     "HIGH",
@@ -33,26 +45,31 @@ debug2 <- function(){
                   #"0/1"
                    )
   return(input)
-}
-input <- debug2()
-#comentar^^
+} # homozigotico 1/1 moderate + high (nao ha high mas for future)
 
-#ativação dos filtros selecionados em debug2()
-cc <- xx[xx$GT %in% input$genot,]
-cc <- cc[cc$Impact %in% input$impacts,]
+input <- filter1() #High 0/1
+input <- filter2() #moderate 1/1
+#correr 1 para eescolher
+
+#ativação dos filtros selecionados
+cc <- xx[xx$GT %in% input$genot & xx$Impact %in% input$impacts, ]
 ###
 
 matches <- match(cc$Gene_name , Descriptions[,1] , nomatch = 27)
 cc <- cbind(cc , "descriptions" = as.character(Descriptions[matches,2]))
 
+tblgo <- read.delim("tabela_GO", sep = "\t")
 
+
+
+
+
+#tables
 cc$Gene_name <- factor(cc$Gene_name, levels = unique(variants$Gene_name))
-View(cc)
-
 dd <- table(cc$strain,cc$Gene_name)
-
 #makes a tabela binaria e sem escala 
 dd <- +( dd > 0)
+
 
 #ordena os genes e as strains para aprecerem no heatmap
 dc <- dd[order(rowSums(dd),decreasing = T),order(colSums(dd),decreasing = T)]
@@ -60,13 +77,34 @@ dc <- dd[order(rowSums(dd),decreasing = T),order(colSums(dd),decreasing = T)]
 heatmap(dc,Rowv=NA,Colv = NA,col = c("lightgray", "steelblue"),scale = "none")
 heatmap(dd)
 
-colSums(dd) |> sort(decreasing = T)
-rowSums(dd) |> sort(decreasing = T)
+colSums(dd) |> sort(decreasing = T) #gene counts
+rowSums(dd) |> sort(decreasing = T) #strain counts
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 #teste
 ee <- dc[,1:90]
 heatmap(ee,Rowv=NA,Colv = NA,col = c("lightgray", "steelblue"),scale = "none")
-##
+###
 
 
 
