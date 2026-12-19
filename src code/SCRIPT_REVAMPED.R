@@ -30,7 +30,7 @@ debug2 <- function(){
     "MODERATE"
   )
   input$genot <- c("1/1"
-                   #"0/1"
+                  #"0/1"
                    )
   return(input)
 }
@@ -58,8 +58,10 @@ dd <- +( dd > 0)
 dc <- dd[order(rowSums(dd),decreasing = T),order(colSums(dd),decreasing = T)]
 
 heatmap(dc,Rowv=NA,Colv = NA,col = c("lightgray", "steelblue"),scale = "none")
+heatmap(dd)
 
 colSums(dd) |> sort(decreasing = T)
+rowSums(dd) |> sort(decreasing = T)
 
 #teste
 ee <- dc[,1:90]
