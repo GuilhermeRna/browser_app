@@ -1,0 +1,83 @@
+GENE_NAME	TERM	GOID	G_ID
+TPT1	tRNA 2'-phosphotransferase activity	GO:0000215	C3_00350W_A
+C5_01610W_A	pseudouridine synthesis	GO:0001522	C5_01610W_A
+RIB2	pseudouridine synthesis	GO:0001522	C5_01940W_A
+PUS4	pseudouridine synthesis	GO:0001522	C5_01180W_A
+C6_02350C_A	pseudouridine synthesis	GO:0001522	C6_02350C_A
+CCA1	tRNA 3'-terminal CCA addition	GO:0001680	C4_00880W_A
+C4_03140C_A	tRNA wobble uridine modification	GO:0002098	C4_03140C_A
+C4_02850W_A	tRNA wobble uridine modification	GO:0002098	C4_02850W_A
+MTO1	tRNA wobble uridine modification	GO:0002098	C1_07800W_A
+C4_00940W_A	tRNA wobble uridine modification	GO:0002098	C4_00940W_A
+C4_05260W_A	tRNA wobble uridine modification	GO:0002098	C4_05260W_A
+C1_08140W_A	tRNA wobble adenosine to inosine editing	GO:0002100	C1_08140W_A
+C7_00130W_A	tRNA wobble adenosine to inosine editing	GO:0002100	C7_00130W_A
+NCS2	tRNA wobble position uridine thiolation	GO:0002143	CR_03550W_A
+SPL1	tRNA wobble position uridine thiolation	GO:0002143	C7_00390W_A
+NCS6	cytosolic tRNA wobble base thiouridylase complex	GO:0002144	C4_01500W_A
+NCS2	cytosolic tRNA wobble base thiouridylase complex	GO:0002144	CR_03550W_A
+ELP3	tRNA wobble base 5-methoxycarbonylmethyl-2-thiouridinylation	GO:0002926	C3_06060W_A
+C1_12570C_A	tRNA wobble base 5-methoxycarbonylmethyl-2-thiouridinylation	GO:0002926	C1_12570C_A
+C2_06480W_A	tRNA N1-guanine methylation	GO:0002939	C2_06480W_A
+TRM1	tRNA N2-guanine methylation	GO:0002940	CR_00900W_A
+FMT1	methionyl-tRNA formyltransferase activity	GO:0004479	C4_06070C_A
+CCA1	CCA tRNA nucleotidyltransferase activity	GO:0004810	C4_00880W_A
+MSK1	aminoacyl-tRNA ligase activity	GO:0004812	C7_01870W_A
+MSK1	lysine-tRNA ligase activity	GO:0004824	C7_01870W_A
+SPL1	tRNA splicing, via endonucleolytic cleavage and ligation	GO:0006388	C7_00390W_A
+LIG1	tRNA splicing, via endonucleolytic cleavage and ligation	GO:0006388	C7_02060W_A
+TPT1	tRNA splicing, via endonucleolytic cleavage and ligation	GO:0006388	C3_00350W_A
+C7_03990C_A	tRNA modification	GO:0006400	C7_03990C_A
+THG1	tRNA modification	GO:0006400	C7_00560C_A
+C2_00820W_A	tRNA modification	GO:0006400	C2_00820W_A
+MSK1	tRNA aminoacylation for protein translation	GO:0006418	C7_01870W_A
+MSK1	lysyl-tRNA aminoacylation	GO:0006430	C7_01870W_A
+C6_04510C_A	tRNA processing	GO:0008033	C6_04510C_A
+C3_00420W_A	tRNA processing	GO:0008033	C3_00420W_A
+C1_09390W_A	tRNA processing	GO:0008033	C1_09390W_A
+C6_02290C_A	tRNA processing	GO:0008033	C6_02290C_A
+CR_00670C_A	tRNA processing	GO:0008033	CR_00670C_A
+MTO1	tRNA processing	GO:0008033	C1_07800W_A
+C1_14330W_A	tRNA processing	GO:0008033	C1_14330W_A
+NCS6	tRNA processing	GO:0008033	C4_01500W_A
+C4_04810C_A	tRNA (guanine(46)-N7)-methyltransferase activity	GO:0008176	C4_04810C_A
+THG1	tRNA guanylyltransferase activity	GO:0008193	C7_00560C_A
+C7_00130W_A	tRNA-specific adenosine deaminase activity	GO:0008251	C7_00130W_A
+TRM1	tRNA (guanine) methyltransferase activity	GO:0016423	CR_00900W_A
+C4_03830W_A	tRNA (guanine) methyltransferase activity	GO:0016423	C4_03830W_A
+CR_04300W_A	tRNA (cytidine-5-)-methyltransferase activity	GO:0016428	CR_04300W_A
+C2_02420C_A	tRNA dihydrouridine synthase activity	GO:0017150	C2_02420C_A
+C2_09500W_A	tRNA dihydrouridine synthase activity	GO:0017150	C2_09500W_A
+DUS4	tRNA dihydrouridine synthase activity	GO:0017150	C5_00290W_A
+SMM1	tRNA dihydrouridine synthase activity	GO:0017150	C2_09890W_A
+RIT1	charged-tRNA amino acid modification	GO:0019988	C3_07620C_A
+C3_07400W_A	tRNA methylation	GO:0030488	C3_07400W_A
+C6_04530C_A	tRNA methylation	GO:0030488	C6_04530C_A
+CR_08940W_A	tRNA methylation	GO:0030488	CR_08940W_A
+CR_04160C_A	tRNA methylation	GO:0030488	CR_04160C_A
+CR_00670C_A	tRNA methylation	GO:0030488	CR_00670C_A
+C4_03830W_A	tRNA methylation	GO:0030488	C4_03830W_A
+C6_02350C_A	tRNA pseudouridine synthesis	GO:0031119	C6_02350C_A
+CR_04160C_A	tRNA (m1A) methyltransferase complex	GO:0031515	CR_04160C_A
+CR_08940W_A	tRNA (m1A) methyltransferase complex	GO:0031515	CR_08940W_A
+TRM12	wybutosine biosynthetic process	GO:0031591	C3_05890W_A
+C4_00940W_A	elongator holoenzyme complex	GO:0033588	C4_00940W_A
+C4_02850W_A	elongator holoenzyme complex	GO:0033588	C4_02850W_A
+C4_05260W_A	elongator holoenzyme complex	GO:0033588	C4_05260W_A
+C1_12570C_A	elongator holoenzyme complex	GO:0033588	C1_12570C_A
+C4_03140C_A	elongator holoenzyme complex	GO:0033588	C4_03140C_A
+C1_11160C_A	tRNA thio-modification	GO:0034227	C1_11160C_A
+C3_00420W_A	3'-tRNA processing endoribonuclease activity	GO:0042781	C3_00420W_A
+RIT1	tRNA adenosine(64)-2'-O-ribosylphosphate transferase activity	GO:0043399	C3_07620C_A
+LIG1	GTP-dependent polyribonucleotide 5'-hydroxyl-kinase activity	GO:0051730	C7_02060W_A
+LIG1	GTP-dependent polyribonucleotide 5'-hydroxyl-kinase activity	GO:0051730	C7_02060W_A
+C1_09390W_A	tRNA dimethylallyltransferase activity	GO:0052381	C1_09390W_A
+C1_08140W_A	tRNA-specific adenosine-34 deaminase activity	GO:0052717	C1_08140W_A
+C1_08140W_A	tRNA-specific adenosine-34 deaminase complex	GO:0052718	C1_08140W_A
+C2_06480W_A	tRNA (guanosine(9)-N1)-methyltransferase activity	GO:0052905	C2_06480W_A
+HMA1	tRNA threonylcarbamoyladenosine dehydratase activity	GO:0061503	C2_00170C_A
+HMA1	cyclic threonylcarbamoyladenosine biosynthetic process	GO:0061504	C2_00170C_A
+ABP140	tRNA C3-cytosine methylation	GO:0106217	C1_02190W_A
+C3_07400W_A	tRNA (cytidine(32)-2'-O)-methyltransferase activity	GO:0106339	C3_07400W_A
+C3_07400W_A	tRNA (guanosine(34)-2'-O)-methyltransferase activity	GO:0106340	C3_07400W_A
+CR_08940W_A	tRNA (adenine(58)-N1)-methyltransferase activity	GO:0160107	CR_08940W_A
