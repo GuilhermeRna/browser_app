@@ -47,25 +47,63 @@ filter2 <- function(){
   return(input)
 } # homozigotico 1/1 moderate + high (nao ha high mas for future)
 
-input <- filter1() #High 0/1
+
+# ####
+
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#input <- filter1() #High 0/1
 input <- filter2() #moderate 1/1
 #correr 1 para eescolher
 
-#ativação dos filtros selecionados
+#ativação dos filtros selecionados # funciona como reset de cc
 cc <- xx[xx$GT %in% input$genot & xx$Impact %in% input$impacts, ]
 ###
+###
+#
+#
+#
+#
+#
+#
+#
 
 
-matches <- match(cc$Gene_name , Descriptions[,1] , nomatch = 27)
-cc <- cbind(cc , "descriptions" = as.character(Descriptions[matches,2]))
+#matches <- match(cc$Gene_name , Descriptions[,1] , nomatch = 27)
+#cc <- cbind(cc , "descriptions" = as.character(Descriptions[matches,2]))
+#descriptions depecrated
+
+
+
+
+
 
 ####### GO terms filtragem
 tblgo <- read.delim("tabela_GO", sep = "\t")
 
+tabela_GO_GENE_TERM <- read.delim("tabela_GO_GENE_TERM.tsv",sep = "\t",header = T)
+
 unique(tabela_GO_GENE_TERM$TERM)
 
 table(tabela_GO_GENE_TERM$TERM) |> sort()
-#######
+
+
+
+
+
+
+
+
+
+#################################heatmap1
 
 #tables tem de se por em fator para ele contar os zeros
 cc$Gene_name <- factor(cc$Gene_name, levels = unique(variants$Gene_name))
@@ -84,9 +122,25 @@ heatmap(dd)
 colSums(dd) |> sort(decreasing = T) #gene counts
 rowSums(dd) |> sort(decreasing = T) #strain counts
 
+###############################
+#heatmap2
 
 
-#algorithm stupeed
+#join genename com hgvs
+
+cc$ID <- paste(cc$Gene_name, cc$HGVS.c)
+
+table2 <- (table(cc$strain,cc$ID))
+heatmap(table2[,colSums(table2)>50],scale = "none")
+
+
+
+
+dim(table2)
+
+
+
+
 
 
 
